@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Quiz App by divya</title>
+    <link rel="stylesheet" href="style.css">     
+</head>
+<body>
+<div class="welcome-container">
+
+  <h1>Welcome to Quiz App</h1>
+  <p>Test your knowledge and challenge yourself!</p>
+
+  <button onclick="QuizApp()">Start Quiz</button>
+
+</div>
+
+
+
+<div id="quizPage" style="display:none;">
+
+    <h1>Simple Quiz App by divya</h1>
+    <p id="timerBox"> <span id="timer">25</span></p>
+
+    <div id="progressText"></div>
+
+<div class="progress-bar">
+  <div id="progressFill"></div>
+</div>
+
+    <!-- Question will appear here -->
+
+    <h2 id="question"></h2>
+    <div id="options"></div>
+
+    <!-- Answer buttons -->     
+ 
+
+    <!-- Result will show here --> 
+    <div id="result"></div>
+
+    <!-- Score will show here -->
+    <p id="score">Score: 0</p>
+
+   
+
+    <!-- Next question button -->
+    
+ 
+      <button id="restartBtn" onclick="restartQuiz()">Restart Quiz</button></div>
+
+    <script src="script.js"></script>
+
+</body>
+</html>
+  
